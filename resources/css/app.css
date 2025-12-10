@@ -1,0 +1,129 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Custom styles for the Laravel application */
+.btn {
+    @apply px-4 py-2 rounded-md font-medium transition duration-200;
+}
+
+.btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+
+.btn-secondary {
+    @apply bg-gray-600 text-white hover:bg-gray-700;
+}
+
+.btn-success {
+    @apply bg-green-600 text-white hover:bg-green-700;
+}
+
+.btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700;
+}
+
+.form-input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
+
+.form-select {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
+
+.form-textarea {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
+
+.card {
+    @apply bg-white rounded-lg shadow-md p-6;
+}
+
+.alert {
+    @apply px-4 py-3 rounded border;
+}
+
+.alert-success {
+    @apply bg-green-100 border-green-400 text-green-700;
+}
+
+.alert-error {
+    @apply bg-red-100 border-red-400 text-red-700;
+}
+
+.alert-warning {
+    @apply bg-yellow-100 border-yellow-400 text-yellow-700;
+}
+
+.alert-info {
+    @apply bg-blue-100 border-blue-400 text-blue-700;
+}
+
+.message-bubble {
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.message-bubble h1 {
+    @apply text-lg font-bold mt-3 mb-2 leading-tight;
+}
+
+.message-bubble h2 {
+    @apply text-base font-bold mt-2 mb-1 leading-tight;
+}
+
+.message-bubble h3 {
+    @apply text-sm font-bold mt-2 mb-1 leading-tight;
+}
+
+.message-bubble p {
+    @apply mb-2 leading-normal;
+}
+
+.message-bubble p:last-child {
+    @apply mb-0;
+}
+
+.message-bubble strong {
+    @apply font-bold;
+}
+
+.message-bubble ul,
+.message-bubble ol {
+    @apply mb-2 ml-4 rtl:mr-4 rtl:ml-0;
+}
+
+.message-bubble li {
+    @apply mb-1 leading-normal;
+}
+
+.message-bubble ul li {
+    @apply list-disc;
+}
+
+.message-bubble ol li {
+    @apply list-decimal;
+}
+
+.message-bubble hr {
+    @apply my-2 border-t border-current opacity-30;
+}
+
+@media (max-width: 640px) {
+    .message-bubble h1 {
+        @apply text-base font-bold;
+    }
+
+    .message-bubble h2 {
+        @apply text-sm font-bold;
+    }
+
+    .message-bubble h3 {
+        @apply text-xs font-bold;
+    }
+
+    .message-bubble p,
+    .message-bubble li {
+        @apply text-xs;
+    }
+}

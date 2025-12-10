@@ -1,0 +1,21 @@
+<?php
+return [
+    'dashboard' => 'ڈیش بورڈ',
+    'subscriptions' => 'سبسکرپشنز',
+    'profile' => 'پروفائل',
+    'drivers' => 'ڈرائیورز',
+    'vehicles' => 'گاڑیاں',
+    'trips' => 'ٹرپس',
+    'waybills' => 'وی بِلز',
+    'logout' => 'لاگ آؤٹ',
+    'login' => 'لاگ ان',
+    'register' => 'رجسٹر کریں',
+    'admin_panel' => 'ایڈمن پینل',
+    'users' => 'صارفین',
+    'plans' => 'پلانز',
+    'payment_methods' => 'ادائیگی کے طریقے',
+    'transactions' => 'ٹرانزیکشنز',
+    'terms_policies' => 'شرائط و پالیسی',
+    'reports' => 'رپورٹس',
+    'settings' => 'ترتیبات',
+];

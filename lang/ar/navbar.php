@@ -1,0 +1,21 @@
+<?php
+return [
+    'dashboard' => 'لوحة التحكم',
+    'subscriptions' => 'الاشتراكات',
+    'profile' => 'الملف الشخصي',
+    'drivers' => 'السائقون',
+    'vehicles' => 'المركبات',
+    'trips' => 'الرحلات',
+    'waybills' => 'بوالص الشحن',
+    'logout' => 'تسجيل الخروج',
+    'login' => 'تسجيل الدخول',
+    'register' => 'إنشاء حساب',
+    'admin_panel' => 'لوحة الإدارة',
+    'users' => 'المستخدمون',
+    'plans' => 'الخطط',
+    'payment_methods' => 'طرق الدفع',
+    'transactions' => 'المعاملات',
+    'terms_policies' =>'الشروط والسياسة',
+    'reports' => 'التقارير',
+    'settings' => 'الإعدادات',
+];

@@ -1,0 +1,21 @@
+<?php
+return [
+    'dashboard' => 'Dashboard',
+    'subscriptions' => 'Subscriptions',
+    'profile' => 'Profile',
+    'drivers' => 'Drivers',
+    'vehicles' => 'Vehicles',
+    'trips' => 'Trips',
+    'waybills' => 'Waybills',
+    'logout' => 'Logout',
+    'login' => 'Login',
+    'register' => 'Register',
+    'admin_panel' => 'Admin Panel',
+    'users' => 'Users',
+    'plans' => 'Plans',
+    'payment_methods' => 'Payment Methods',
+    'transactions' => 'Transactions',
+    'terms_policies' => 'Terms & Policy',
+    'reports' => 'Reports',
+    'settings' => 'Settings',
+];

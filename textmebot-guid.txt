@@ -1,0 +1,51 @@
+textmebot docs:
+How to send WhatsApp Documents with the API:
+You can easly send Documents with the TextMeBot API using the following URL: https://api.textmebot.com/send.php?recipient=[phone number]&apikey=[your apikey]&document=[url of document] You can optionally add the following parameters: &test=[Text to show below the document]&filename=[Filename to show in the whatsapp message]&json=[yes/no] to receive the response in json format
+- How to send WhatsApp Text Messages with the API:
+You can easly send Text Messages with the TextMeBot API using the following URL:
+https://api.textmebot.com/send.php?recipient=[phone number]&apikey=[your  apikey]&text=[text to send]
+- How to send WhatsApp Images with the API:
+You can easly send Text Messages with the TextMeBot API using the following URL:
+https://api.textmebot.com/send.php?recipient=[phone number]&apikey=[your apikey]&text=[text to send]&file=url of image]
+- How to receive the WhatsApp answers:
+If you want to receive the answers from the WA number connected to the api, you can use a webhook.
+As soon as you add your endpoint, all the messages received in your number will be sent to this webhook with a POST method including the content in json format as follows:
+{
+    "type": "text",
+    "from": "549191919191",
+    "from_name": "Joan",
+    "to": "54134123123",
+    "file": "null",
+    "message": "Text Message received in WhatsApp"
+}
+Setup
+To setup the webhook, please use the link below to configure your webhook:
+https://api.textmebot.com/webhook.php?apikey=<YOUR_APIKEY_HERE>
+Test the webhook
+You can test the webhook using your own tools or you can also test it using this online tool.
+Receive with php
+You can reuse this php code to implement the webhook in your own server.
+Receive in Google AppSheet
+If you use Google AppSheet, you can receive the answers into your App using the instructions documented here.
+Create a chatbot in Botpress
+If you are planning to create a chatbot, have a look at Botpress with TextMeBot API Video. (create a chatbot in 6min)
+- How to send Emoticons with the API:
+Many people were asking if it is possible to send emojis (emoticos) with the WhatsApp API. The answer is Yes!
+
+It is pretty straigt forward to incorporate emoticos in your notifications.
+
+Select the emoticon that you want to use. ➡ HERE ⬅ you have a list of 1816 emoticons to choose! You can basically use any Unicode emoticon.
+URLencode the text that you would like to send with the emoticon included. You can use a function like urlencode() in PHP or you can use an online encoder tool to do it. (See more details below.)
+That’s it! Just call to the API with the text econded that contains the emoticons.
+Example:
+
+Plain text: 💦 Water leak in the basement
+URL Encoded text: %F0%9F%92%A6%20Water%20leak%20in%20the%20basement
+Visible in the App:
+
+
+Online URL Encoder tool:
+
+There are many Online URL Encoder Tools. And this is one of them (https://www.urlencoder.org/):
+
+Just type the message in the window from the top and click Encode. The text will be URLencoded and ready to use with the API.

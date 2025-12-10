@@ -1,0 +1,362 @@
+<?php
+
+return [
+    'required' => 'The :attribute field is required.',
+    'email' => 'The :attribute field must be a valid email address.',
+    'unique' => 'The :attribute has already been taken.',
+    'min' => [
+        'string' => 'The :attribute field must be at least :min characters.',
+        'numeric' => 'The :attribute field must be at least :min.',
+    ],
+    'max' => [
+        'string' => 'The :attribute field must not be greater than :max characters.',
+        'numeric' => 'The :attribute field must not be greater than :max.',
+    ],
+    'confirmed' => 'The :attribute field confirmation does not match.',
+    'numeric' => 'The :attribute field must be a number.',
+    'integer' => 'The :attribute field must be an integer.',
+    'string' => 'The :attribute field must be a string.',
+    'date' => 'The :attribute field must be a valid date.',
+    'image' => 'The :attribute field must be an image.',
+    'mimes' => 'The :attribute field must be a file of type: :values.',
+    'size' => 'The :attribute field must be :size.',
+    'between' => [
+        'numeric' => 'The :attribute field must be between :min and :max.',
+        'string' => 'The :attribute field must be between :min and :max characters.',
+    ],
+    'exists' => 'The selected :attribute is invalid.',
+    'boolean' => 'The :attribute field must be true or false.',
+    'array' => 'The :attribute field must be an array.',
+    'in' => 'The selected :attribute is invalid.',
+    'not_in' => 'The selected :attribute is invalid.',
+    'regex' => 'The :attribute field format is invalid.',
+    'url' => 'The :attribute field format is invalid.',
+    'alpha' => 'The :attribute field must only contain letters.',
+    'alpha_num' => 'The :attribute field must only contain letters and numbers.',
+    'digits' => 'The :attribute field must be :digits digits.',
+    'digits_between' => 'The :attribute field must be between :min and :max digits.',
+
+    'attributes' => [
+        'plate_number' => 'plate number',
+        'plate_right_letter' => 'right letter',
+        'plate_middle_letter' => 'middle letter',
+        'plate_left_letter' => 'left letter',
+        'plate_type_id' => 'plate type',
+        'vehicle_type' => 'vehicle type',
+        'vehicle_model' => 'vehicle model',
+        'driver_id' => 'driver',
+        'vehicle_locomotive_type_id' => 'vehicle locomotive type',
+        'user_id' => 'user',
+        'plan_id' => 'plan',
+        'status' => 'status',
+        'start_date' => 'start date',
+        'end_date' => 'end date',
+        'billing_cycle' => 'billing cycle',
+        'amount_paid' => 'amount paid',
+        'payment_method' => 'payment method',
+        'transaction_id' => 'transaction ID',
+        'meta_data' => 'meta data',
+        'trip_id' => 'trip',
+        'sender_name' => 'sender name',
+        'sender_phone' => 'sender phone',
+        'sender_city_id' => 'sender city',
+        'recipient_name' => 'recipient name',
+        'recipient_phone' => 'recipient phone',
+        'recipient_city_id' => 'recipient city',
+        'fare' => 'fare',
+        'payment_method_id' => 'payment method',
+        'unite' => 'unit',
+        'good_type_id' => 'good type',
+        'vehicle_id' => 'vehicle',
+        'received_date' => 'received date',
+        'expected_delivery_date' => 'expected delivery date',
+        'waybills' => 'waybills',
+        'notes.txt' => 'notes',
+        'name' => 'name',
+        'phone' => 'phone',
+        'identity_number' => 'identity number',
+        'version_number' => 'version number',
+        'bio' => 'bio',
+        'date_of_birth' => 'date of birth',
+        'address' => 'address',
+        'city' => 'city',
+        'country' => 'country',
+        'avatar' => 'avatar',
+        'id_number' => 'ID number',
+        'driver_phone' => 'driver phone',
+        'driver_note' => 'driver note',
+        'driver_city' => 'driver city',
+        'email' => 'email',
+        'password' => 'password',
+        'login' => 'email or phone',
+        'otp' => 'OTP',
+        'new_password' => 'new password',
+        'new_password_confirmation' => 'new password confirmation',
+        'unit_id' => 'unit',
+        'quantity' => 'quantity',
+        'weight' => 'weight',
+        'dimensions' => 'dimensions',
+        'dangerous_code' => 'dangerous code',
+    ],
+
+    'custom' => [
+        'unit_id' => [
+            'required' => 'The unit is required',
+            'exists' => 'The selected unit is invalid',
+        ],
+        'quantity' => [
+            'required' => 'The quantity is required',
+            'numeric' => 'The quantity must be a number',
+            'min' => 'The quantity must be at least 0.1',
+        ],
+        'weight' => [
+            'required' => 'The weight is required',
+            'numeric' => 'The weight must be a number',
+            'min' => 'The weight must be at least 0',
+        ],
+        'dimensions' => [
+            'string' => 'The dimensions must be a string',
+        ],
+        'dangerous_code' => [
+            'integer' => 'The dangerous code must be an integer',
+        ],
+        'login' => [
+            'required' => 'The email or phone field is required',
+            'string' => 'The email or phone must be a string',
+        ],
+        'otp' => [
+            'required' => 'The OTP field is required',
+            'string' => 'The OTP must be a string',
+            'size' => 'The OTP must be 6 digits',
+            'regex' => 'The OTP must be 6 digits',
+        ],
+        'new_password' => [
+            'required' => 'The new password field is required',
+            'string' => 'The new password must be a string',
+            'size' => 'The new password must be 6 digits',
+            'regex' => 'The new password must contain only numbers',
+        ],
+        'new_password_confirmation' => [
+            'required' => 'The new password confirmation field is required',
+            'string' => 'The new password confirmation must be a string',
+            'same' => 'The new password confirmation must match the new password',
+        ],
+        'email' => [
+            'required' => 'The email field is required',
+            'email' => 'The email must be a valid email address',
+        ],
+        'password' => [
+            'required' => 'The password field is required',
+            'string' => 'The password must be a string',
+        ],
+        'id_number' => [
+            'string' => 'The ID number must be a string',
+            'max' => 'The ID number may not be greater than 12 characters',
+        ],
+        'driver_phone' => [
+            'required' => 'The driver phone is required',
+            'string' => 'The driver phone must be a string',
+            'max' => 'The driver phone may not be greater than 100 characters',
+        ],
+        'driver_note' => [
+            'string' => 'The driver note must be a string',
+            'max' => 'The driver note may not be greater than 1000 characters',
+        ],
+        'driver_city' => [
+            'string' => 'The driver city must be a string',
+            'max' => 'The driver city may not be greater than 1000 characters',
+        ],
+        'name' => [
+            'required' => 'The name is required',
+            'string' => 'The name must be a string',
+            'max' => 'The name may not be greater than 255 characters',
+        ],
+        'phone' => [
+            'string' => 'The phone must be a string',
+            'max' => 'The phone may not be greater than 20 characters',
+        ],
+        'identity_number' => [
+            'required' => 'The identity number is required',
+            'string' => 'The identity number must be a string',
+            'regex' => 'The identity number must contain only numbers',
+            'unique' => 'The identity number has already been taken',
+        ],
+        'version_number' => [
+            'required' => 'The version number is required',
+            'regex' => 'The version number must be 2 digits',
+        ],
+        'bio' => [
+            'string' => 'The bio must be a string',
+            'max' => 'The bio may not be greater than 1000 characters',
+        ],
+        'date_of_birth' => [
+            'date' => 'The date of birth must be a valid date',
+        ],
+        'address' => [
+            'string' => 'The address must be a string',
+            'max' => 'The address may not be greater than 255 characters',
+        ],
+        'city' => [
+            'string' => 'The city must be a string',
+            'max' => 'The city may not be greater than 100 characters',
+        ],
+        'country' => [
+            'string' => 'The country must be a string',
+            'max' => 'The country may not be greater than 100 characters',
+        ],
+        'avatar' => [
+            'image' => 'The avatar must be an image',
+            'mimes' => 'The avatar must be a file of type: jpeg, png, jpg, gif',
+            'max' => 'The avatar may not be greater than 2 megabytes',
+        ],
+        'notes.txt' => [
+            'string' => 'The notes must be a string',
+            'max' => 'The notes may not be greater than 1000 characters',
+        ],
+        'vehicle_id' => [
+            'required' => 'The vehicle is required',
+            'exists' => 'The selected vehicle is invalid',
+        ],
+        'received_date' => [
+            'required' => 'The received date is required',
+            'date' => 'The received date must be a valid date',
+        ],
+        'expected_delivery_date' => [
+            'required' => 'The expected delivery date is required',
+            'date' => 'The expected delivery date must be a valid date',
+            'after' => 'The expected delivery date must be after the received date',
+        ],
+        'waybills' => [
+            'required' => 'The waybills are required',
+            'array' => 'The waybills must be an array',
+            'min' => 'At least one waybill must be selected',
+        ],
+        'trip_id' => [
+            'required' => 'The trip is required',
+            'exists' => 'The selected trip is invalid',
+        ],
+        'sender_name' => [
+            'required' => 'The sender name is required',
+            'string' => 'The sender name must be a string',
+            'max' => 'The sender name may not be greater than 255 characters',
+        ],
+        'sender_phone' => [
+            'required' => 'The sender phone is required',
+            'string' => 'The sender phone must be a string',
+            'max' => 'The sender phone may not be greater than 20 characters',
+        ],
+        'sender_city_id' => [
+            'required' => 'The sender city is required',
+            'exists' => 'The selected sender city is invalid',
+        ],
+        'recipient_name' => [
+            'required' => 'The recipient name is required',
+            'string' => 'The recipient name must be a string',
+            'max' => 'The recipient name may not be greater than 255 characters',
+        ],
+        'recipient_phone' => [
+            'required' => 'The recipient phone is required',
+            'string' => 'The recipient phone must be a string',
+            'max' => 'The recipient phone may not be greater than 20 characters',
+        ],
+        'recipient_city_id' => [
+            'required' => 'The recipient city is required',
+            'exists' => 'The selected recipient city is invalid',
+        ],
+        'fare' => [
+            'required' => 'The fare is required',
+            'numeric' => 'The fare must be a number',
+            'min' => 'The fare must be at least 0',
+        ],
+        'payment_method_id' => [
+            'required' => 'The payment method is required',
+            'exists' => 'The selected payment method is invalid',
+        ],
+        'unite' => [
+            'required' => 'The unit is required',
+            'exists' => 'The selected unit is invalid',
+        ],
+        'good_type_id' => [
+            'required' => 'The good type is required',
+            'exists' => 'The selected good type is invalid',
+        ],
+        'plate_number' => [
+            'required' => 'The plate number is required',
+            'string' => 'The plate number must be a string',
+            'size' => 'The plate number must be 4 digits',
+        ],
+        'plate_right_letter' => [
+            'required' => 'The right letter is required',
+            'string' => 'The right letter must be a string',
+            'size' => 'The right letter must be 1 character',
+        ],
+        'plate_middle_letter' => [
+            'required' => 'The middle letter is required',
+            'string' => 'The middle letter must be a string',
+            'size' => 'The middle letter must be 1 character',
+        ],
+        'plate_left_letter' => [
+            'required' => 'The left letter is required',
+            'string' => 'The left letter must be a string',
+            'size' => 'The left letter must be 1 character',
+        ],
+        'plate_type_id' => [
+            'required' => 'The plate type is required',
+            'exists' => 'The selected plate type is invalid',
+        ],
+        'vehicle_type' => [
+            'string' => 'The vehicle type must be a string',
+        ],
+        'vehicle_model' => [
+            'string' => 'The vehicle model must be a string',
+        ],
+        'driver_id' => [
+            'required' => 'The driver is required',
+            'exists' => 'The selected driver is invalid',
+        ],
+        'vehicle_locomotive_type_id' => [
+            'required' => 'The vehicle locomotive type is required',
+            'exists' => 'The selected vehicle locomotive type is invalid',
+        ],
+        'user_id' => [
+            'required' => 'The user is required',
+            'exists' => 'The selected user is invalid',
+        ],
+        'plan_id' => [
+            'required' => 'The plan is required',
+            'exists' => 'The selected plan is invalid',
+        ],
+        'status' => [
+            'required' => 'The status is required',
+            'string' => 'The status must be a string',
+        ],
+        'start_date' => [
+            'required' => 'The start date is required',
+            'date' => 'The start date must be a valid date',
+        ],
+        'end_date' => [
+            'date' => 'The end date must be a valid date',
+            'after_or_equal' => 'The end date must be after or equal to the start date',
+        ],
+        'billing_cycle' => [
+            'required' => 'The billing cycle is required',
+            'string' => 'The billing cycle must be a string',
+            'in' => 'The selected billing cycle is invalid',
+        ],
+        'amount_paid' => [
+            'required' => 'The amount paid is required',
+            'numeric' => 'The amount paid must be a number',
+            'min' => 'The amount paid must be at least 0',
+        ],
+        'payment_method' => [
+            'string' => 'The payment method must be a string',
+        ],
+        'transaction_id' => [
+            'string' => 'The transaction ID must be a string',
+        ],
+        'meta_data' => [
+            'json' => 'The meta data must be a valid JSON',
+        ],
+        'cities_at_least_one_must_be_saudi_arabia' => 'At least one of sender city or recipient city must be from Saudi Arabia.',
+    ],
+];

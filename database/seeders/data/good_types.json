@@ -1,0 +1,2361 @@
+[
+    [
+        {
+            "bayan_id": 14,
+            "name_en": "Dry Fast-Moving Consum",
+            "name_ar": "سلع استهلاكية سريعة الحركة الجافة",
+            "name_hi": "सूखी तेजी से बिकने वाली उपभोक्ता वस्तुएं",
+            "name_fa": "کالاهای مصرفی با گردش سریع خشک",
+            "name_ur": "خشک تیزی سے فروخت ہونے والی صارفین کی اشیاء",
+            "parent": {
+                "bayan_id": 12,
+                "name_en": "Food Items",
+                "name_ar": "مواد غذائية",
+                "name_hi": "खाद्य पदार्थ",
+                "name_fa": "مواد غذایی",
+                "name_ur": "خوراک کے سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 15,
+            "name_en": "Cold Fast-Moving Consum",
+            "name_ar": "سلع استهلاكية سريعة الحركة المبردة",
+            "name_hi": "ठंडी तेजी से बिकने वाली उपभोक्ता वस्तुएं",
+            "name_fa": "کالاهای مصرفی با گردش سریع سرد",
+            "name_ur": "سرد تیزی سے فروخت ہونے والی صارفین کی اشیاء",
+            "parent": {
+                "bayan_id": 12,
+                "name_en": "Food Items",
+                "name_ar": "مواد غذائية",
+                "name_hi": "खाद्य पदार्थ",
+                "name_fa": "مواد غذایی",
+                "name_ur": "خوراک کے سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 16,
+            "name_en": "Dry Health Care",
+            "name_ar": "مواد الرعاية الصحية الجافة",
+            "name_hi": "सूखी स्वास्थ्य देखभाल",
+            "name_fa": "مراقبت های بهداشتی خشک",
+            "name_ur": "خشک صحت کی دیکھ بھال",
+            "parent": {
+                "bayan_id": 12,
+                "name_en": "Food Items",
+                "name_ar": "مواد غذائية",
+                "name_hi": "खाद्य पदार्थ",
+                "name_fa": "مواد غذایی",
+                "name_ur": "خوراک کے سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 17,
+            "name_en": "Cold Health Care",
+            "name_ar": "مواد الرعاية الصحية المبردة",
+            "name_hi": "ठंडी स्वास्थ्य देखभाल",
+            "name_fa": "مراقبت های بهداشتی سرد",
+            "name_ur": "سرد صحت کی دیکھ بھال",
+            "parent": {
+                "bayan_id": 12,
+                "name_en": "Food Items",
+                "name_ar": "مواد غذائية",
+                "name_hi": "खाद्य पदार्थ",
+                "name_fa": "مواد غذایی",
+                "name_ur": "خوراک کے سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 18,
+            "name_en": "Petrol 91",
+            "name_ar": "بنزين 91",
+            "name_hi": "पेट्रोल 91",
+            "name_fa": "بنزین 91",
+            "name_ur": "پٹرول 91",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 19,
+            "name_en": "Petrol 95",
+            "name_ar": "بنزين 95",
+            "name_hi": "पेट्रोल 95",
+            "name_fa": "بنزین 95",
+            "name_ur": "پٹرول 95",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 20,
+            "name_en": "Diesel",
+            "name_ar": "ديزل",
+            "name_hi": "डीजल",
+            "name_fa": "دیزل",
+            "name_ur": "ڈیزل",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 21,
+            "name_en": "Kerosene",
+            "name_ar": "كيروسين",
+            "name_hi": "मिट्टी का तेल",
+            "name_fa": "نفت",
+            "name_ur": "مٹی کا تیل",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 22,
+            "name_en": "Petrochemicals",
+            "name_ar": "بتروكيماويات",
+            "name_hi": "पेट्रोकेमिकल्स",
+            "name_fa": "پتروشیمی",
+            "name_ur": "پیٹروکیمیکلز",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 23,
+            "name_en": "Oils",
+            "name_ar": "زيوت",
+            "name_hi": "तेल",
+            "name_fa": "روغن‌ها",
+            "name_ur": "تیل",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 24,
+            "name_en": "Petroleum Gas",
+            "name_ar": "غاز نفطي",
+            "name_hi": "पेट्रोलियम गैस",
+            "name_fa": "گاز نفتی",
+            "name_ur": "پٹرولیم گیس",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 25,
+            "name_en": "Continent",
+            "name_ar": "قار",
+            "name_hi": "महाद्वीप",
+            "name_fa": "قاره",
+            "name_ur": "براعظم",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 26,
+            "name_en": "Paraffin Wax",
+            "name_ar": "شمع برافين",
+            "name_hi": "पैराफिन मोम",
+            "name_fa": "موم پارافین",
+            "name_ur": "پیرافین موم",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 27,
+            "name_en": "Asphalt",
+            "name_ar": "اسفلت",
+            "name_hi": "डामर",
+            "name_fa": "آسفالت",
+            "name_ur": "اسفالٹ",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 28,
+            "name_en": "Jet Fuel",
+            "name_ar": "وقود الطائرات",
+            "name_hi": "जेट ईंधन",
+            "name_fa": "سوخت جت",
+            "name_ur": "جیٹ ایندھن",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 29,
+            "name_en": "Private Transportation For Individuals",
+            "name_ar": "النقل الخاص للافراد",
+            "name_hi": "व्यक्तियों के लिए निजी परिवहन",
+            "name_fa": "حمل و نقل خصوصی برای افراد",
+            "name_ur": "افراد کے لیے نجی نقل و حمل",
+            "parent": {
+                "bayan_id": 13,
+                "name_en": "Vehicle Transportation",
+                "name_ar": "نقل المركبات",
+                "name_hi": "वाहन परिवहन",
+                "name_fa": "حمل و نقل وسایل نقلیه",
+                "name_ur": "گاڑیوں کی نقل و حمل",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 30,
+            "name_en": "Vehicle Transportation For Individuals",
+            "name_ar": "نقل المركبات للافراد",
+            "name_hi": "व्यक्तियों के लिए वाहन परिवहन",
+            "name_fa": "حمل و نقل وسایل نقلیه برای افراد",
+            "name_ur": "افراد کے لیے گاڑیوں کی نقل و حمل",
+            "parent": {
+                "bayan_id": 13,
+                "name_en": "Vehicle Transportation",
+                "name_ar": "نقل المركبات",
+                "name_hi": "वाहन परिवहन",
+                "name_fa": "حمل و نقل وسایل نقلیه",
+                "name_ur": "گاڑیوں کی نقل و حمل",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 31,
+            "name_en": "Private Transport For Business Sector",
+            "name_ar": "النقل الخاص لقطاع الاعمال",
+            "name_hi": "व्यवसाय क्षेत्र के लिए निजी परिवहन",
+            "name_fa": "حمل و نقل خصوصی برای بخش کسب و کار",
+            "name_ur": "کاروباری شعبے کے لیے نجی نقل و حمل",
+            "parent": {
+                "bayan_id": 13,
+                "name_en": "Vehicle Transportation",
+                "name_ar": "نقل المركبات",
+                "name_hi": "वाहन परिवहन",
+                "name_fa": "حمل و نقل وسایل نقلیه",
+                "name_ur": "گاڑیوں کی نقل و حمل",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 32,
+            "name_en": "Business Vehicle Transportation",
+            "name_ar": "نقل المركبات لقطاع الاعمال",
+            "name_hi": "व्यवसाय वाहन परिवहन",
+            "name_fa": "حمل و نقل وسایل نقلیه کسب و کار",
+            "name_ur": "کاروباری گاڑیوں کی نقل و حمل",
+            "parent": {
+                "bayan_id": 13,
+                "name_en": "Vehicle Transportation",
+                "name_ar": "نقل المركبات",
+                "name_hi": "वाहन परिवहन",
+                "name_fa": "حمل و نقل وسایل نقلیه",
+                "name_ur": "گاڑیوں کی نقل و حمل",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 33,
+            "name_en": "Damaged Vehicles Transportation",
+            "name_ar": "نقل المركبات المتضررة",
+            "name_hi": "क्षतिग्रस्त वाहनों का परिवहन",
+            "name_fa": "حمل و نقل وسایل نقلیه آسیب دیده",
+            "name_ur": "نقصان زدہ گاڑیوں کی نقل و حمل",
+            "parent": {
+                "bayan_id": 13,
+                "name_en": "Vehicle Transportation",
+                "name_ar": "نقل المركبات",
+                "name_hi": "वाहन परिवहन",
+                "name_fa": "حمل و نقل وسایل نقلیه",
+                "name_ur": "گاڑیوں کی نقل و حمل",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 45,
+            "name_en": "Concrete",
+            "name_ar": "الخرسانة",
+            "name_hi": "कंक्रीट",
+            "name_fa": "بتن",
+            "name_ur": "کنکریٹ",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 46,
+            "name_en": "Steel",
+            "name_ar": "الصلب",
+            "name_hi": "स्टील",
+            "name_fa": "فولاد",
+            "name_ur": "سٹیل",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 47,
+            "name_en": "Pipes and water extension materials include tanks",
+            "name_ar": "الأنابيب ومواد تمديد الأعمال المائية وتشمل الخزانات",
+            "name_hi": "पाइप और पानी के विस्तार सामग्री जिसमें टैंक शामिल हैं",
+            "name_fa": "لوله‌ها و مواد توسعه آب شامل مخازن",
+            "name_ur": "پائپ اور پانی کی توسیعی مواد جس میں ٹینکیں شامل ہیں",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 48,
+            "name_en": "Glass and aluminum panels include doors and windows",
+            "name_ar": "الألواح الزجاجية والألمنيوم وتشمل الأبواب والنوافذ",
+            "name_hi": "कांच और एल्यूमीनियम पैनल जिसमें दरवाजे और खिड़कियां शामिल हैं",
+            "name_fa": "پانل‌های شیشه و آلومینیوم شامل درها و پنجره‌ها",
+            "name_ur": "شیشے اور ایلومینیم پینل جس میں دروازے اور کھڑکیاں شامل ہیں",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 49,
+            "name_en": "Finishing works, paints and external textures",
+            "name_ar": "اعمال التشطيب والدهانات والتكسيات الخارجية",
+            "name_hi": "फिनिशिंग वर्क, पेंट और बाहरी बनावट",
+            "name_fa": "کارهای نهایی، رنگ‌ها و بافت‌های خارجی",
+            "name_ur": "فنشنگ کے کام، پینٹ اور بیرونی ساخت",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 50,
+            "name_en": "Equipment and tools include saws, hammers, fisher",
+            "name_ar": "المعدات والأدوات وتشمل المناشير والمطارق ومراوح اللياسة وهزازات الخرسانة ",
+            "name_hi": "उपकरण और औजार जिसमें आरी, हथौड़े, फिशर शामिल हैं",
+            "name_fa": "تجهیزات و ابزار شامل اره، چکش، فیشر",
+            "name_ur": "سامان اور اوزار جس میں آری، ہتھوڑے، فشر شامل ہیں",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 51,
+            "name_en": "Plumbing work and health extensions",
+            "name_ar": "أعمال السباكة والتمديدات الصحية",
+            "name_hi": "प्लंबिंग कार्य और स्वास्थ्य विस्तार",
+            "name_fa": "کار لوله‌کشی و توسعه بهداشتی",
+            "name_ur": "پلمبرنگ کا کام اور صحت کی توسیعات",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 52,
+            "name_en": "Insulating materials",
+            "name_ar": "مواد العزل",
+            "name_hi": "इन्सुलेशन सामग्री",
+            "name_fa": "مواد عایق",
+            "name_ur": "مواد موصلیت",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 53,
+            "name_en": "Book and asphalt materials",
+            "name_ar": "مواد الدفان والسفلتة",
+            "name_hi": "पुस्तक और डामर सामग्री",
+            "name_fa": "مواد کتاب و آسفالت",
+            "name_ur": "کتاب اور اسفالٹ مواد",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 54,
+            "name_en": "Woods include carpentry wood, doors and succession",
+            "name_ar": "الأخشاب وتشمل أخشاب النجارة والأبواب وخلافة",
+            "name_hi": "लकड़ी जिसमें बढ़ईगीरी की लकड़ी, दरवाजे और उत्तराधिकार शामिल हैं",
+            "name_fa": "چوب‌ها شامل چوب نجاری، درها و جانشینی",
+            "name_ur": "لکڑی جس میں بڑھئی کی لکڑی، دروازے اور جانشینی شامل ہیں",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 55,
+            "name_en": "Reinforcing",
+            "name_ar": " حديد التسليح",
+            "name_hi": "सुदृढीकरण",
+            "name_fa": "تقویت",
+            "name_ur": "مضبوطی",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 56,
+            "name_en": "Electricity extensions materials",
+            "name_ar": "مواد تمديدات الكهرباء",
+            "name_hi": "बिजली विस्तार सामग्री",
+            "name_fa": "مواد توسعه برق",
+            "name_ur": "بجلی کی توسیعی مواد",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 57,
+            "name_en": "Stones, rocks and paving materials, and this is formed tiles",
+            "name_ar": "الأحجار والصخور ومواد الرصف ويشكل ذلك البلاط",
+            "name_hi": "पत्थर, चट्टानें और फर्श सामग्री, और यह टाइल्स बनाता है",
+            "name_fa": "سنگ‌ها، صخره‌ها و مواد سنگفرش، و این کاشی‌ها را تشکیل می‌دهد",
+            "name_ur": "پتھر، چٹانیں اور فرش بچھانے کے مواد، اور یہ ٹائلز بناتا ہے",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 58,
+            "name_en": "Clay",
+            "name_ar": "الطين",
+            "name_hi": "मिट्टी",
+            "name_fa": "خاک رس",
+            "name_ur": "مٹی",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 59,
+            "name_en": "Brick",
+            "name_ar": "الطوب",
+            "name_hi": "ईंट",
+            "name_fa": "آجر",
+            "name_ur": "اینٹ",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 60,
+            "name_en": "Air conditioning tools and machines include extension tubes and air dictations",
+            "name_ar": " أدوات وآلات التكييف وتشمل أنابيب التمديد والدكتات الهوائية",
+            "name_hi": "एयर कंडीशनिंग उपकरण और मशीनें जिसमें एक्सटेंशन ट्यूब और एयर डिक्टेशन शामिल हैं",
+            "name_fa": "ابزار و ماشین‌آلات تهویه مطبوع شامل لوله‌های توسعه و دیکته‌های هوا",
+            "name_ur": "ایئر کنڈیشنگ کے اوزار اور مشینیں جس میں توسیعی ٹیوبیں اور ہوا کی ڈکٹیشن شامل ہیں",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 61,
+            "name_en": "Bauxite/ Aluminium Ore - AL2O3 > 40?",
+            "name_ar": "بوكسيت عالي النسبة",
+            "name_hi": "बॉक्साइट/एल्युमीनियम अयस्क - AL2O3 > 40%",
+            "name_fa": "بوکسیت/سنگ معدن آلومینیوم - AL2O3 > 40%",
+            "name_ur": "باکسائٹ/ایلومینیم ore - AL2O3 > 40%",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 62,
+            "name_en": "Copper",
+            "name_ar": "النحاس",
+            "name_hi": "तांबा",
+            "name_fa": "مس",
+            "name_ur": "تانبا",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 63,
+            "name_en": "Iron ore - Fe> 40?",
+            "name_ar": "خام الحديد عالي النسبة",
+            "name_hi": "लौह अयस्क - Fe> 40%",
+            "name_fa": "سنگ آهن - Fe> 40%",
+            "name_ur": "آئرن ore - Fe> 40%",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 64,
+            "name_en": "Ilmenite",
+            "name_ar": "اليمينايت",
+            "name_hi": "इल्मेनाइट",
+            "name_fa": "ایلمنیت",
+            "name_ur": "المینائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 65,
+            "name_en": "Nickel",
+            "name_ar": "النيكل",
+            "name_hi": "निकल",
+            "name_fa": "نیکل",
+            "name_ur": "نکل",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 66,
+            "name_en": "Niobium",
+            "name_ar": "نيوبيوم",
+            "name_hi": "नायोबियम",
+            "name_fa": "نیوبیوم",
+            "name_ur": "نایوبیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 67,
+            "name_en": "Phosphate Rock",
+            "name_ar": "الفوسفات",
+            "name_hi": "फॉस्फेट रॉक",
+            "name_fa": "سنگ فسفات",
+            "name_ur": "فاسفیٹ راک",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 68,
+            "name_en": "Quartz - Silica Content > 95?",
+            "name_ar": "كوارتز",
+            "name_hi": "क्वार्ट्ज - सिलिका सामग्री > 95%",
+            "name_fa": "کوارتز - محتوای سیلیس > 95%",
+            "name_ur": "کوارٹج - سلیکا مواد > 95%",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 69,
+            "name_en": "Rare Earth Elements",
+            "name_ar": "العناصر الأرضية النادرة",
+            "name_hi": "दुर्लभ पृथ्वी तत्व",
+            "name_fa": "عناصر خاکی نادر",
+            "name_ur": "نایاب ارتھ عناصر",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 70,
+            "name_en": "Rutile",
+            "name_ar": "روتيل",
+            "name_hi": "रूटाइल",
+            "name_fa": "روتیل",
+            "name_ur": "روٹائل",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 71,
+            "name_en": "Serpentinite - Gemstone variety",
+            "name_ar": " سربنتين",
+            "name_hi": "सर्पेन्टिनाइट - रत्न किस्म",
+            "name_fa": "سرپنتینیت - انواع سنگ قیمتی",
+            "name_ur": "سرپنٹینائٹ - جواہرات کی قسم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 72,
+            "name_en": "Thorium",
+            "name_ar": "الثوريوم",
+            "name_hi": "थोरियम",
+            "name_fa": "توریم",
+            "name_ur": "تھوریم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 73,
+            "name_en": "Tin",
+            "name_ar": "القصدير",
+            "name_hi": "टिन",
+            "name_fa": "قلع",
+            "name_ur": "ٹن",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 74,
+            "name_en": "Tungsten",
+            "name_ar": "تنغستون",
+            "name_hi": "टंगस्टन",
+            "name_fa": "تنگستن",
+            "name_ur": "ٹنگسٹن",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 75,
+            "name_en": "Zinc",
+            "name_ar": "الزنك",
+            "name_hi": "जस्ता",
+            "name_fa": "روی",
+            "name_ur": "زنک",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 76,
+            "name_en": "Zirconium",
+            "name_ar": "زركوينيوم",
+            "name_hi": "जिरकोनियम",
+            "name_fa": "زیرکونیوم",
+            "name_ur": "زرکونیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 77,
+            "name_en": "Agate",
+            "name_ar": "عقيق",
+            "name_hi": "एक्ट",
+            "name_fa": "عقیق",
+            "name_ur": "عقیق",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 78,
+            "name_en": "Asbestos",
+            "name_ar": "اسبستوس",
+            "name_hi": "एस्बेस्टस",
+            "name_fa": "آزبست",
+            "name_ur": "ایسبیسٹوس",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 79,
+            "name_en": "Beryllium",
+            "name_ar": "بيريليوم",
+            "name_hi": "बेरिलियम",
+            "name_fa": "بریلیوم",
+            "name_ur": "بیریلیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 80,
+            "name_en": "Corundum",
+            "name_ar": "كورندوم",
+            "name_hi": "कुरुंडम",
+            "name_fa": "کوراندوم",
+            "name_ur": "کورنڈم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 81,
+            "name_en": "Diamonds",
+            "name_ar": "الماس",
+            "name_hi": "हीरे",
+            "name_fa": "الماس",
+            "name_ur": "ہیرے",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 82,
+            "name_en": "Diaspore",
+            "name_ar": "دياسبور",
+            "name_hi": "डायस्पोर",
+            "name_fa": "دیاسپور",
+            "name_ur": "ڈایسپور",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 83,
+            "name_en": "Hafnium",
+            "name_ar": "الهفينيوم",
+            "name_hi": "हाफ्नियम",
+            "name_fa": "هافنیوم",
+            "name_ur": "ہافنیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 84,
+            "name_en": "Lead",
+            "name_ar": "الرصاص",
+            "name_hi": "सीसा",
+            "name_fa": "سرب",
+            "name_ur": "سیسہ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 85,
+            "name_en": "Leucoxene",
+            "name_ar": "لكوكسين",
+            "name_hi": "ल्यूकोक्सीन",
+            "name_fa": "لوکوکسن",
+            "name_ur": "لیوکوکسن",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 86,
+            "name_en": "Lithium",
+            "name_ar": "الليثيوم",
+            "name_hi": "लिथियम",
+            "name_fa": "لیتیوم",
+            "name_ur": "لیتھیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 87,
+            "name_en": "Manganese",
+            "name_ar": "منغنيز",
+            "name_hi": "मैंगनीज",
+            "name_fa": "منگنز",
+            "name_ur": "مینگنیز",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 88,
+            "name_en": "Molybdenum",
+            "name_ar": "الموليبدينوم",
+            "name_hi": "मोलिब्डेनम",
+            "name_fa": "مولیبدن",
+            "name_ur": "مولیبڈینم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 89,
+            "name_en": "Platinum Group Metals",
+            "name_ar": "مجموعة عناصر البلاتينيوم",
+            "name_hi": "प्लैटिनम समूह धातु",
+            "name_fa": "فلزات گروه پلاتین",
+            "name_ur": "پلاٹینم گروپ دھاتیں",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 90,
+            "name_en": "Pyrite",
+            "name_ar": "بيريت",
+            "name_hi": "पाइराइट",
+            "name_fa": "پیریت",
+            "name_ur": "پائرائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 91,
+            "name_en": "Tantalum",
+            "name_ar": "تنتاليوم",
+            "name_hi": "टैंटलम",
+            "name_fa": "تانتالوم",
+            "name_ur": "ٹینٹلم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 92,
+            "name_en": "Uranium",
+            "name_ar": "يورانيوم",
+            "name_hi": "यूरेनियम",
+            "name_fa": "اورانیوم",
+            "name_ur": "یورینیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 93,
+            "name_en": "Vanadium",
+            "name_ar": "فناديوم",
+            "name_hi": "वैनेडियम",
+            "name_fa": "وانادیوم",
+            "name_ur": "وینیڈیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 94,
+            "name_en": "Xenotime",
+            "name_ar": "زينوتيم",
+            "name_hi": "जेनोटाइम",
+            "name_fa": "زنوتیم",
+            "name_ur": "زینوٹائم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 95,
+            "name_en": "Cadmium",
+            "name_ar": "كادميوم",
+            "name_hi": "कैडमियम",
+            "name_fa": "کادمیوم",
+            "name_ur": "کیڈمیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 96,
+            "name_en": "chromium",
+            "name_ar": "كروميوم",
+            "name_hi": "क्रोमियम",
+            "name_fa": "کروم",
+            "name_ur": "کرومیم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 97,
+            "name_en": "Garnet Minerals Group - Precious Stone",
+            "name_ar": "معادن مجموعة الجارنت - الأحجار الكريمة",
+            "name_hi": "गार्नेट खनिज समूह - कीमती पत्थर",
+            "name_fa": "گروه مواد معدنی گارنت - سنگ قیمتی",
+            "name_ur": "گارنٹ معدنیات گروپ - قیمتی پتھر",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 98,
+            "name_en": "Gemstone & semi-precious stones",
+            "name_ar": "احجار كريمة وشبه الكريمة",
+            "name_hi": "रत्न और अर्ध-कीमती पत्थर",
+            "name_fa": "سنگ قیمتی و نیمه قیمتی",
+            "name_ur": "جواہرات اور نیم قیمتی پتھر",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 99,
+            "name_en": "Gold",
+            "name_ar": "الذهب",
+            "name_hi": "सोना",
+            "name_fa": "طلا",
+            "name_ur": "سونے",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 100,
+            "name_en": "Jasper",
+            "name_ar": "جاسبر",
+            "name_hi": "जैस्पर",
+            "name_fa": "یشم",
+            "name_ur": "جیسپر",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 101,
+            "name_en": "Olivine - Peridot/ Gemstone variety",
+            "name_ar": "اوليفين-بيردوت/نوع حجر كريم",
+            "name_hi": "ओलिविन - पेरिडॉट/रत्न किस्म",
+            "name_fa": "اولیوین - پریدوت/انواع سنگ قیمتی",
+            "name_ur": "اولیوین - پیرڈوٹ/جواہرات کی قسم",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 102,
+            "name_en": "Silver",
+            "name_ar": "الفضة",
+            "name_hi": "चांदी",
+            "name_fa": "نقره",
+            "name_ur": "چاندی",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 103,
+            "name_en": "Unlisted mineral or metal ore",
+            "name_ar": "معادن وخامات غير مدرجة",
+            "name_hi": "असूचीबद्ध खनिज या धातु अयस्क",
+            "name_fa": "مواد معدنی یا سنگ معدن فلزی فهرست نشده",
+            "name_ur": "غیر درج شدہ معدنیات یا دھاتی ore",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 104,
+            "name_en": "Bauxite/ Aluminium Ore - AL2O3 < 40?",
+            "name_ar": "بوكسيت منخفض النسبة",
+            "name_hi": "बॉक्साइट/एल्युमीनियम अयस्क - AL2O3 < 40%",
+            "name_fa": "بوکسیت/سنگ معدن آلومینیوم - AL2O3 < 40%",
+            "name_ur": "باکسائٹ/ایلومینیم ore - AL2O3 < 40%",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 105,
+            "name_en": "Red clay",
+            "name_ar": "الطين الاحمر",
+            "name_hi": "लाल मिट्टी",
+            "name_fa": "خاک رس قرمز",
+            "name_ur": "سرخ مٹی",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 106,
+            "name_en": "Bentonite",
+            "name_ar": "بنتونايت",
+            "name_hi": "बेंटोनाइट",
+            "name_fa": "بنتونیت",
+            "name_ur": "بینٹونائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 107,
+            "name_en": "Kaolin",
+            "name_ar": "الكاولين",
+            "name_hi": "काओलिन",
+            "name_fa": "کائولین",
+            "name_ur": "کاؤلن",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 108,
+            "name_en": "Diatomite",
+            "name_ar": "دياتومايت",
+            "name_hi": "डायटोमाइट",
+            "name_fa": "دیاتومیت",
+            "name_ur": "ڈایٹومائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 109,
+            "name_en": "Dolomite",
+            "name_ar": "دولومايت",
+            "name_hi": "डोलोमाइट",
+            "name_fa": "دولومیت",
+            "name_ur": "ڈولومائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 110,
+            "name_en": "Feldspar",
+            "name_ar": "فلسبار",
+            "name_hi": "फेल्डस्पार",
+            "name_fa": "فلدسپات",
+            "name_ur": "فیلڈسپار",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 111,
+            "name_en": "Fluorite",
+            "name_ar": "فلورايت",
+            "name_hi": "फ्लोराइट",
+            "name_fa": "فلوریت",
+            "name_ur": "فلورائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 112,
+            "name_en": "Garnet Minerals Group - Other Uses",
+            "name_ar": "معادن مجموعة الجارنت - استخدامات أخرى",
+            "name_hi": "गार्नेट खनिज समूह - अन्य उपयोग",
+            "name_fa": "گروه مواد معدنی گارنت - مصارف دیگر",
+            "name_ur": "گارنٹ معدنیات گروپ - دیگر استعمال",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 113,
+            "name_en": "Gypsum & Anhydrite",
+            "name_ar": "جبس وانهيدرايت",
+            "name_hi": "जिप्सम और एनहाइड्राइट",
+            "name_fa": "گچ و انهیدریت",
+            "name_ur": "جپسم اور اینہائیڈرائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 114,
+            "name_en": "Iron ore - Fe<40?",
+            "name_ar": "خام الحديد منخفض النسبة",
+            "name_hi": "लौह अयस्क - Fe<40%",
+            "name_fa": "سنگ آهن - Fe<40%",
+            "name_ur": "آئرن ore - Fe<40%",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 115,
+            "name_en": "Limestone for industry",
+            "name_ar": "حجر جيري للصناعة",
+            "name_hi": "उद्योग के लिए चूना पत्थर",
+            "name_fa": "سنگ آهک برای صنعت",
+            "name_ur": "صنعت کے لیے چونے کا پتھر",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 116,
+            "name_en": "Magnesite",
+            "name_ar": "مغنيزايت",
+            "name_hi": "मैग्नेसाइट",
+            "name_fa": "منیزیت",
+            "name_ur": "میگنے سائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 117,
+            "name_en": "Marble for industry",
+            "name_ar": "رخام للصناعة",
+            "name_hi": "उद्योग के लिए संगमरमर",
+            "name_fa": "مرمر برای صنعت",
+            "name_ur": "صنعت کے لیے سنگ مرمر",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 118,
+            "name_en": "Nepheline Syenite",
+            "name_ar": "نيفلين سيانيت",
+            "name_hi": "नेफेलाइन सायनाइट",
+            "name_fa": "نفلین سینیت",
+            "name_ur": "نیفلین سائنائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 119,
+            "name_en": "Perlite",
+            "name_ar": "بيرليت",
+            "name_hi": "पर्लाइट",
+            "name_fa": "پرلیت",
+            "name_ur": "پرلائٹ",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 120,
+            "name_en": "Potash",
+            "name_ar": "بوتاس",
+            "name_hi": "पोटाश",
+            "name_fa": "پتاس",
+            "name_ur": "پوٹاش",
+            "parent": {
+                "bayan_id": 6,
+                "name_en": "Mining or Fossilization Materials",
+                "name_ar": "مواد أعمال التعدين أو التحجير",
+                "name_hi": "खनन या जीवाश्मीकरण सामग्री",
+                "name_fa": "مواد معدن‌کاوی یا فسیل‌سازی",
+                "name_ur": "کان کنی یا فوسلائزیشن کے مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 121,
+            "name_en": "Cement",
+            "name_ar": "أسمنت",
+            "name_hi": "सीमेंट",
+            "name_fa": "سیمان",
+            "name_ur": "سیمنٹ",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 122,
+            "name_en": "Dairy",
+            "name_ar": "الألبان",
+            "name_hi": "डेयरी",
+            "name_fa": "لبنیات",
+            "name_ur": "ڈیری",
+            "parent": {
+                "bayan_id": 12,
+                "name_en": "Food Items",
+                "name_ar": "مواد غذائية",
+                "name_hi": "खाद्य पदार्थ",
+                "name_fa": "مواد غذایی",
+                "name_ur": "خوراک کے سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 123,
+            "name_en": "Birds",
+            "name_ar": "الطيور",
+            "name_hi": "पक्षी",
+            "name_fa": "پرندگان",
+            "name_ur": "پرندے",
+            "parent": {
+                "bayan_id": 11,
+                "name_en": "LIVE ANIMALS",
+                "name_ar": "حيوانات حية",
+                "name_hi": "जीवित जानवर",
+                "name_fa": "حیوانات زنده",
+                "name_ur": "زندہ جانور",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 124,
+            "name_en": "Cattles",
+            "name_ar": "المواشي",
+            "name_hi": "मवेशी",
+            "name_fa": "گاو",
+            "name_ur": "مویشی",
+            "parent": {
+                "bayan_id": 11,
+                "name_en": "LIVE ANIMALS",
+                "name_ar": "حيوانات حية",
+                "name_hi": "जीवित जानवर",
+                "name_fa": "حیوانات زنده",
+                "name_ur": "زندہ جانور",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 125,
+            "name_en": "Sanitation",
+            "name_ar": "الصرف الصحي",
+            "name_hi": "स्वच्छता",
+            "name_fa": "بهداشت",
+            "name_ur": "صفائی",
+            "parent": null
+        },
+        {
+            "bayan_id": 126,
+            "name_en": "Water Tanks",
+            "name_ar": "صهاريج الماء",
+            "name_hi": "पानी की टंकियाँ",
+            "name_fa": "مخازن آب",
+            "name_ur": "پانی کے ٹینک",
+            "parent": null
+        },
+        {
+            "bayan_id": 127,
+            "name_en": "Gas Tanks",
+            "name_ar": " صهاريج الغاز",
+            "name_hi": "गैस टैंक",
+            "name_fa": "مخازن گاز",
+            "name_ur": "گیس کے ٹینک",
+            "parent": null
+        },
+        {
+            "bayan_id": 128,
+            "name_en": "Sand",
+            "name_ar": "الرمل",
+            "name_hi": "रेत",
+            "name_fa": "ماسه",
+            "name_ur": "ریت",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 130,
+            "name_en": "Used spare and scrap",
+            "name_ar": "قطع الغيار المستعملة والسكراب",
+            "name_hi": "इस्तेमाल किए गए स्पेयर और स्क्रैप",
+            "name_fa": "قطعات یدکی استفاده شده و ضایعات",
+            "name_ur": "استعمال شدہ اسپیئر اور سکریپ",
+            "parent": {
+                "bayan_id": 129,
+                "name_en": "Spares",
+                "name_ar": "قطع غيار",
+                "name_hi": "स्पेयर पार्ट्स",
+                "name_fa": "قطعات یدکی",
+                "name_ur": "اسپیئر پارٹس",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 132,
+            "name_en": "Computers, electronic and optical products",
+            "name_ar": "الحواسيب والمنتجات الإلكترونية والبصرية",
+            "name_hi": "कंप्यूटर, इलेक्ट्रॉनिक और ऑप्टिकल उत्पाद",
+            "name_fa": "کامپیوترها، محصولات الکترونیکی و نوری",
+            "name_ur": "کمپیوٹرز، الیکٹرانک اور آپٹیکل مصنوعات",
+            "parent": {
+                "bayan_id": 131,
+                "name_en": "Reinforcing",
+                "name_ar": " الإلكترونيات",
+                "name_hi": "इलेक्ट्रॉनिक्स",
+                "name_fa": "الکترونیک",
+                "name_ur": "الیکٹرانکس",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 134,
+            "name_en": "Tires",
+            "name_ar": "الإطارات",
+            "name_hi": "टायर",
+            "name_fa": "لاستیک",
+            "name_ur": "ٹائر",
+            "parent": {
+                "bayan_id": 129,
+                "name_en": "Spares",
+                "name_ar": "قطع غيار",
+                "name_hi": "स्पेयर पार्ट्स",
+                "name_fa": "قطعات یدکی",
+                "name_ur": "اسپیئر پارٹس",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 135,
+            "name_en": "Plastic materials",
+            "name_ar": "المواد البلاستيكية",
+            "name_hi": "प्लास्टिक सामग्री",
+            "name_fa": "مواد پلاستیکی",
+            "name_ur": "پلاسٹک مواد",
+            "parent": {
+                "bayan_id": 5,
+                "name_en": "Industrial",
+                "name_ar": "صناعية",
+                "name_hi": "औद्योगिक",
+                "name_fa": "صنعتی",
+                "name_ur": "صنعتی",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 136,
+            "name_en": "Chemicals materials",
+            "name_ar": "المواد الكيميائية",
+            "name_hi": "रासायनिक सामग्री",
+            "name_fa": "مواد شیمیایی",
+            "name_ur": "کیمیائی مواد",
+            "parent": null
+        },
+        {
+            "bayan_id": 137,
+            "name_en": "Forage and grain",
+            "name_ar": "الأعلاف والحبوب",
+            "name_hi": "चारा और अनाज",
+            "name_fa": "علوفه و غلات",
+            "name_ur": "چارہ اور اناج",
+            "parent": {
+                "bayan_id": 4,
+                "name_en": "Agricultural",
+                "name_ar": "زراعية",
+                "name_hi": "कृषि",
+                "name_fa": "کشاورزی",
+                "name_ur": "زراعت",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 138,
+            "name_en": "Oils",
+            "name_ar": "الزيوت",
+            "name_hi": "तेल",
+            "name_fa": "روغن‌ها",
+            "name_ur": "تیل",
+            "parent": {
+                "bayan_id": 12,
+                "name_en": "Food Items",
+                "name_ar": "مواد غذائية",
+                "name_hi": "खाद्य पदार्थ",
+                "name_fa": "مواد غذایی",
+                "name_ur": "خوراک کے سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 139,
+            "name_en": "Oils",
+            "name_ar": "الزيوت",
+            "name_hi": "तेल",
+            "name_fa": "روغن‌ها",
+            "name_ur": "تیل",
+            "parent": {
+                "bayan_id": 10,
+                "name_en": "Petroleum Products",
+                "name_ar": "منتجات بترولية",
+                "name_hi": "पेट्रोलियम उत्पाद",
+                "name_fa": "محصولات نفتی",
+                "name_ur": "پٹرولیم مصنوعات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 140,
+            "name_en": "Prefabricated Houses",
+            "name_ar": "البيوت الجاهزة",
+            "name_hi": "प्रीफैब्रिकेटेड घर",
+            "name_fa": "خانه‌های پیش ساخته",
+            "name_ur": "پریفابریکیٹڈ گھر",
+            "parent": null
+        },
+        {
+            "bayan_id": 142,
+            "name_en": "Soft drinks",
+            "name_ar": "المشروبات الغازية",
+            "name_hi": "शीतल पेय",
+            "name_fa": "نوشابه",
+            "name_ur": "سافٹ ڈرنکس",
+            "parent": {
+                "bayan_id": 12,
+                "name_en": "Food Items",
+                "name_ar": "مواد غذائية",
+                "name_hi": "खाद्य पदार्थ",
+                "name_fa": "مواد غذایی",
+                "name_ur": "خوراک کے سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 143,
+            "name_en": "Raw materials for manufacturing industries",
+            "name_ar": "المواد الأولية للصناعات التحويلية",
+            "name_hi": "विनिर्माण उद्योगों के लिए कच्चा माल",
+            "name_fa": "مواد اولیه برای صنایع تولیدی",
+            "name_ur": "مینوفیکچرنگ صنعتوں کے لیے خام مال",
+            "parent": {
+                "bayan_id": 5,
+                "name_en": "Industrial",
+                "name_ar": "صناعية",
+                "name_hi": "औद्योगिक",
+                "name_fa": "صنعتی",
+                "name_ur": "صنعتی",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 144,
+            "name_en": "Camels and Horses",
+            "name_ar": "الجمال والأحصنة",
+            "name_hi": "ऊंट और घोड़े",
+            "name_fa": "شترها و اسبها",
+            "name_ur": "اونٹ اور گھوڑے",
+            "parent": {
+                "bayan_id": 11,
+                "name_en": "LIVE ANIMALS",
+                "name_ar": "حيوانات حية",
+                "name_hi": "जीवित जानवर",
+                "name_fa": "حیوانات زنده",
+                "name_ur": "زندہ جانور",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 145,
+            "name_en": "Used Furniture",
+            "name_ar": "الأثاث المستعمل",
+            "name_hi": "इस्तेमाल किया गया फर्नीचर",
+            "name_fa": "مبلمان استفاده شده",
+            "name_ur": "استعمال شدہ فرنیچر",
+            "parent": {
+                "bayan_id": 133,
+                "name_en": "Furniture",
+                "name_ar": "الأثاث",
+                "name_hi": "फर्नीचर",
+                "name_fa": "مبلمان",
+                "name_ur": "فرنیچر",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 146,
+            "name_en": " New Furniture",
+            "name_ar": "الأثاث الجديد",
+            "name_hi": "नया फर्नीचर",
+            "name_fa": "مبلمان جدید",
+            "name_ur": "نیا فرنیچر",
+            "parent": {
+                "bayan_id": 133,
+                "name_en": "Furniture",
+                "name_ar": "الأثاث",
+                "name_hi": "फर्नीचर",
+                "name_fa": "مبلمان",
+                "name_ur": "فرنیچر",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 147,
+            "name_en": "Clothes and Shoes",
+            "name_ar": "الملابس والأحذية",
+            "name_hi": "कपड़े और जूते",
+            "name_fa": "لباس و کفش",
+            "name_ur": "کپڑے اور جوتے",
+            "parent": null
+        },
+        {
+            "bayan_id": 148,
+            "name_en": "Charcoal and Firewood",
+            "name_ar": "الفحم والحطب",
+            "name_hi": "लकड़ी का कोयला और जलाऊ लकड़ी",
+            "name_fa": "ذغال و هیزم",
+            "name_ur": "لکڑی کا کوئلہ اور ایندھن کی لکڑی",
+            "parent": null
+        },
+        {
+            "bayan_id": 149,
+            "name_en": "Medicines",
+            "name_ar": "الأدوية",
+            "name_hi": "दवाएं",
+            "name_fa": "داروها",
+            "name_ur": "دوائیں",
+            "parent": null
+        },
+        {
+            "bayan_id": 150,
+            "name_en": "Leather products and related products",
+            "name_ar": "المنتجات الجلدية والمنتجات ذات الصلة",
+            "name_hi": "चमड़े के उत्पाद और संबंधित उत्पाद",
+            "name_fa": "محصولات چرمی و محصولات مرتبط",
+            "name_ur": "چمڑے کی مصنوعات اور متعلقہ مصنوعات",
+            "parent": {
+                "bayan_id": 5,
+                "name_en": "Industrial",
+                "name_ar": "صناعية",
+                "name_hi": "औद्योगिक",
+                "name_fa": "صنعتی",
+                "name_ur": "صنعتی",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 151,
+            "name_en": "Paper and its products",
+            "name_ar": "الورق ومنتجاته",
+            "name_hi": "कागज और उसके उत्पाद",
+            "name_fa": "کاغذ و محصولات آن",
+            "name_ur": "کاغذ اور اس کی مصنوعات",
+            "parent": {
+                "bayan_id": 5,
+                "name_en": "Industrial",
+                "name_ar": "صناعية",
+                "name_hi": "औद्योगिक",
+                "name_fa": "صنعتی",
+                "name_ur": "صنعتی",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 152,
+            "name_en": "Rubber and plastics",
+            "name_ar": "المطاط واللدائن",
+            "name_hi": "रबर और प्लास्टिक",
+            "name_fa": "لاستیک و پلاستیک",
+            "name_ur": "ربڑ اور پلاسٹک",
+            "parent": {
+                "bayan_id": 5,
+                "name_en": "Industrial",
+                "name_ar": "صناعية",
+                "name_hi": "औद्योगिक",
+                "name_fa": "صنعتی",
+                "name_ur": "صنعتی",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 153,
+            "name_en": "Veterinary medicines",
+            "name_ar": "الأدوية البيطرية",
+            "name_hi": "पशु चिकित्सा दवाएं",
+            "name_fa": "داروهای دامی",
+            "name_ur": "ویٹرنری دوائیں",
+            "parent": null
+        },
+        {
+            "bayan_id": 154,
+            "name_en": "Bicycles",
+            "name_ar": "الدراجات الهوائية",
+            "name_hi": "साइकिल",
+            "name_fa": "دوچرخه",
+            "name_ur": "سائیکلیں",
+            "parent": null
+        },
+        {
+            "bayan_id": 155,
+            "name_en": "Motorbikes",
+            "name_ar": "الدراجات النارية",
+            "name_hi": "मोटरबाइक",
+            "name_fa": "موتورسیکلت",
+            "name_ur": "موٹر سائیکلیں",
+            "parent": null
+        },
+        {
+            "bayan_id": 156,
+            "name_en": "Medical supplies and hospital supplies",
+            "name_ar": "المستلزمات الطبية و مستلزمات المستشفيات ",
+            "name_hi": "चिकित्सा आपूर्ति और अस्पताल आपूर्ति",
+            "name_fa": "تجهیزات پزشکی و تجهیزات بیمارستان",
+            "name_ur": "طبی سپلائیز اور ہسپتال کی سپلائیز",
+            "parent": null
+        },
+        {
+            "bayan_id": 157,
+            "name_en": "Books",
+            "name_ar": "الكتب",
+            "name_hi": "किताबें",
+            "name_fa": "کتابها",
+            "name_ur": "کتابیں",
+            "parent": null
+        },
+        {
+            "bayan_id": 158,
+            "name_en": "Agricultural materials and fertilizers",
+            "name_ar": "المواد الزراعية والأسمدة",
+            "name_hi": "कृषि सामग्री और उर्वरक",
+            "name_fa": "مواد کشاورزی و کودها",
+            "name_ur": "زرعی مواد اور کھادیں",
+            "parent": {
+                "bayan_id": 4,
+                "name_en": "Agricultural",
+                "name_ar": "زراعية",
+                "name_hi": "कृषि",
+                "name_fa": "کشاورزی",
+                "name_ur": "زراعت",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 159,
+            "name_en": "Electricity Generators",
+            "name_ar": "مولدات الكهرباء",
+            "name_hi": "बिजली जनरेटर",
+            "name_fa": "ژنراتورهای برق",
+            "name_ur": "بجلی جنریٹر",
+            "parent": null
+        },
+        {
+            "bayan_id": 160,
+            "name_en": "Textile and sewing materials",
+            "name_ar": "مواد النسيج والخياطة",
+            "name_hi": "टेक्सटाइल और सिलाई सामग्री",
+            "name_fa": "مواد نساجی و خیاطی",
+            "name_ur": "ٹیکسٹائل اور سلائی کے مواد",
+            "parent": null
+        },
+        {
+            "bayan_id": 161,
+            "name_en": "Tobacco Products",
+            "name_ar": "منتجات التبغ",
+            "name_hi": "तंबाकू उत्पाद",
+            "name_fa": "محصولات تنباکو",
+            "name_ur": "تمباکو کی مصنوعات",
+            "parent": null
+        },
+        {
+            "bayan_id": 162,
+            "name_en": "Remnants",
+            "name_ar": "مخلفات",
+            "name_hi": "अवशेष",
+            "name_fa": "باقیمانده",
+            "name_ur": "بقیہ",
+            "parent": null
+        },
+        {
+            "bayan_id": 164,
+            "name_en": "Ferrous materials",
+            "name_ar": "المواد الحديدية",
+            "name_hi": "लौह सामग्री",
+            "name_fa": "مواد آهنی",
+            "name_ur": "فیرس مواد",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 165,
+            "name_en": "New spare",
+            "name_ar": "قطع غيار جديدة",
+            "name_hi": "नए स्पेयर",
+            "name_fa": "قطعات یدکی جدید",
+            "name_ur": "نئے اسپیئر",
+            "parent": {
+                "bayan_id": 129,
+                "name_en": "Spares",
+                "name_ar": "قطع غيار",
+                "name_hi": "स्पेयर पार्ट्स",
+                "name_fa": "قطعات یدکی",
+                "name_ur": "اسپیئر پارٹس",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 166,
+            "name_en": "Bottled water",
+            "name_ar": "مياه معبأة",
+            "name_hi": "बोतलबंद पानी",
+            "name_fa": "آب بطری",
+            "name_ur": "بوتل کا پانی",
+            "parent": null
+        },
+        {
+            "bayan_id": 168,
+            "name_en": "Medical Waste",
+            "name_ar": "نفايات طبية",
+            "name_hi": "चिकित्सा अपशिष्ट",
+            "name_fa": "ضایعات پزشکی",
+            "name_ur": "طبی فضلہ",
+            "parent": {
+                "bayan_id": 141,
+                "name_en": "Waste material",
+                "name_ar": "النفايات",
+                "name_hi": "अपशिष्ट सामग्री",
+                "name_fa": "مواد زائد",
+                "name_ur": "فضلہ مواد",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 169,
+            "name_en": "sponges",
+            "name_ar": "الأسفنج",
+            "name_hi": "स्पंज",
+            "name_fa": "اسفنج",
+            "name_ur": "اسفنج",
+            "parent": null
+        },
+        {
+            "bayan_id": 170,
+            "name_en": "gypsum",
+            "name_ar": "جبس",
+            "name_hi": "जिप्सम",
+            "name_fa": "گچ",
+            "name_ur": "جپسم",
+            "parent": {
+                "bayan_id": 34,
+                "name_en": "Building And Construction Items",
+                "name_ar": "مواد البناء و التشييد",
+                "name_hi": "भवन निर्माण सामग्री",
+                "name_fa": "مواد ساختمانی و ساخت و ساز",
+                "name_ur": "عمارتی اور تعمیراتی سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 171,
+            "name_en": "Vegetables and fruits",
+            "name_ar": "الخضروات والفواكه",
+            "name_hi": "सब्जियां और फल",
+            "name_fa": "سبزیجات و میوه",
+            "name_ur": "سبزیاں اور پھل",
+            "parent": {
+                "bayan_id": 12,
+                "name_en": "Food Items",
+                "name_ar": "مواد غذائية",
+                "name_hi": "खाद्य पदार्थ",
+                "name_fa": "مواد غذایی",
+                "name_ur": "خوراک کے سامان",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 172,
+            "name_en": "Electrical Appliances",
+            "name_ar": "الاجهزة الكهربائية",
+            "name_hi": "बिजली के उपकरण",
+            "name_fa": "لوازم برقی",
+            "name_ur": "الیکٹریکل آلات",
+            "parent": null
+        },
+        {
+            "bayan_id": 173,
+            "name_en": "Refrigerators",
+            "name_ar": "الثلاجات",
+            "name_hi": "रेफ्रिजरेटर",
+            "name_fa": "یخچال",
+            "name_ur": "ریفریجریٹر",
+            "parent": {
+                "bayan_id": 172,
+                "name_en": "Electrical Appliances",
+                "name_ar": "الاجهزة الكهربائية",
+                "name_hi": "बिजली के उपकरण",
+                "name_fa": "لوازم برقی",
+                "name_ur": "الیکٹریکل آلات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 175,
+            "name_en": "washing machines",
+            "name_ar": "الغسالات",
+            "name_hi": "वाशिंग मशीन",
+            "name_fa": "ماشین لباسشویی",
+            "name_ur": "واشنگ مشینیں",
+            "parent": {
+                "bayan_id": 172,
+                "name_en": "Electrical Appliances",
+                "name_ar": "الاجهزة الكهربائية",
+                "name_hi": "बिजली के उपकरण",
+                "name_fa": "لوازم برقی",
+                "name_ur": "الیکٹریکل آلات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 176,
+            "name_en": "Air conditioners",
+            "name_ar": "المكيفات",
+            "name_hi": "एयर कंडीशनर",
+            "name_fa": "کولر گازی",
+            "name_ur": "ایئر کنڈیشنر",
+            "parent": {
+                "bayan_id": 172,
+                "name_en": "Electrical Appliances",
+                "name_ar": "الاجهزة الكهربائية",
+                "name_hi": "बिजली के उपकरण",
+                "name_fa": "لوازم برقی",
+                "name_ur": "الیکٹریکل آلات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 177,
+            "name_en": "Ovens",
+            "name_ar": "الافران",
+            "name_hi": "ओवन",
+            "name_fa": "فر",
+            "name_ur": "اوون",
+            "parent": {
+                "bayan_id": 172,
+                "name_en": "Electrical Appliances",
+                "name_ar": "الاجهزة الكهربائية",
+                "name_hi": "बिजली के उपकरण",
+                "name_fa": "لوازم برقی",
+                "name_ur": "الیکٹریکل آلات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 178,
+            "name_en": "Other unclassified",
+            "name_ar": "اخري غير مصنفه",
+            "name_hi": "अन्य अवर्गीकृत",
+            "name_fa": "سایر طبقه بندی نشده",
+            "name_ur": "دیگر غیر درجہ بند",
+            "parent": {
+                "bayan_id": 172,
+                "name_en": "Electrical Appliances",
+                "name_ar": "الاجهزة الكهربائية",
+                "name_hi": "बिजली के उपकरण",
+                "name_fa": "لوازم برقی",
+                "name_ur": "الیکٹریکل آلات",
+                "parent": null
+            }
+        },
+        {
+            "bayan_id": 179,
+            "name_en": "containers",
+            "name_ar": "حاويات",
+            "name_hi": "कंटेनर",
+            "name_fa": "کنتینر",
+            "name_ur": "کنٹینر",
+            "parent": null
+        },
+        {
+            "bayan_id": 192,
+            "name_en": "Perfumes",
+            "name_ar": "عطور",
+            "name_hi": "इत्र",
+            "name_fa": "عطر",
+            "name_ur": "عطر",
+            "parent": null
+        }
+    ]
+]
